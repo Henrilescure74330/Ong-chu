@@ -318,6 +318,16 @@ h2::after{content:"";display:block;width:70px;height:2px;margin-top:14px;backgro
 .b1{margin-left:-12px}.b2{animation-delay:-.8s}.b3{margin-left:10px;animation-delay:-1.6s}
 @keyframes bulle{0%{transform:translateY(0);opacity:0}20%{opacity:1}100%{transform:translateY(-120px);opacity:0}}
 @media (prefers-reduced-motion:reduce){.bouchon,.bulles{animation:none}}
+
+.tarmac{position:relative;height:130px;background:linear-gradient(180deg,#2a2c33,#17181c);border-top:1px solid rgba(217,180,90,.4);border-bottom:1px solid rgba(217,180,90,.4);overflow:hidden}
+.tarmac::before{content:"";position:absolute;left:0;right:0;top:64px;height:4px;background:repeating-linear-gradient(90deg,#f7f1e3 0 34px,transparent 34px 68px)}
+.marquage{position:absolute;right:12px;top:8px;font:900 italic 30px var(--f-titre);color:rgba(247,241,227,.35)}
+.gros-avion{position:absolute;top:14px;left:-70px;font-size:46px;animation:decolle 6s ease-in infinite}
+@keyframes decolle{0%{transform:translate(0,0)}60%{transform:translate(70vw,0)}100%{transform:translate(110vw,-60px) rotate(-12deg)}}
+.minibus{position:absolute;bottom:8px;right:-60px;font-size:36px;animation:roule2 4.5s linear infinite}
+.camion{position:absolute;bottom:8px;right:-60px;font-size:32px;animation:roule2 4.5s linear infinite;animation-delay:-2.2s}
+@keyframes roule2{to{transform:translateX(calc(-100vw - 120px))}}
+@media (prefers-reduced-motion:reduce){.gros-avion,.minibus,.camion{animation:none}}
 </style>
 </head>
 <body>
@@ -437,6 +447,19 @@ h2::after{content:"";display:block;width:70px;height:2px;margin-top:14px;backgro
         <div class="mot"><b>« Bien Moustapha ! »</b><span>Très bien, merci, et toi ?</span><i>Usage : réponse automatique, même quand ça ne va pas.</i></div>
         <div class="mot"><b>« Casse-toi PakPak ! »</b><span>Je t'aime bien, mon ami.</span><i>Usage : la phrase la plus affectueuse du dictionnaire.</i></div>
         <div class="mot"><b>« Kader ! »</b><span>Mot magique. Il ne veut rien dire, il veut tout dire.</span><i>Usage : selon l'humeur.</i></div>
+      </div>
+      <div class="recit">Et quand il ne parlait pas patois, il roulait sur le tarmac d'Orly. 🛫</div>
+      <div class="tarmac" aria-hidden="true">
+        <span class="gros-avion">✈️</span>
+        <span class="minibus">🚐</span>
+        <span class="camion">🛻</span>
+        <span class="marquage">27</span>
+      </div>
+      <div class="int">
+        <p>Pistes d'atterrissage, pistes de décollage : Ong Chu y conduisait les <b>minibus</b> et les <b>mini camions</b>, entre les avions.</p>
+        <span class="bulle">La tour de contrôle : « Avion 61, vous êtes autorisé à décoller. »</span><br>
+        <span class="bulle d cri">Ong Chu : « Attends, je passe d'abord avec mon minibus ! Salut Ralouf ! »</span>
+        <p style="margin-top:12px">Le seul homme d'Orly à avoir fait la priorité aux Airbus… en klaxonnant. 📯</p>
       </div>
       <div class="recit bas">Concours d'éloquence : éliminé au premier tour. Concours d'insultes affectueuses : champion du monde, catégorie aéroport. 🏆</div>
     </div>
