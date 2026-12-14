@@ -9,7 +9,7 @@
 <meta property="og:title" content="🎂 Joyeux anniversaire Ong Chu : 61 ans, la BD">
 <meta property="og:description" content="61 ans et toujours Stayin' Alive : une BD animée rien que pour toi.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&family=Josefin+Sans:wght@400;600;700&family=Monoton&family=Rye&family=Nunito:wght@600;800;900&family=Noto+Sans+Lao:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&family=Josefin+Sans:wght@400;600;700&family=Monoton&family=Rye&family=Alfa+Slab+One&family=Nunito:wght@600;800;900&family=Noto+Sans+Lao:wght@700&display=swap" rel="stylesheet">
 <style>
 :root{--noir:#16141a;--or:#ffc72c;--or2:#ffe48a;--rouge:#d7262e;--bleu:#1b2a6b;--papier:#fff8e7;--rose:#ff6fa5;
   --f-titre:"Luckiest Guy",Impact,sans-serif;--f-bd:Bangers,Impact,sans-serif;--f-texte:Nunito,system-ui,sans-serif;color-scheme:dark}
@@ -373,6 +373,25 @@ h2::after{content:"";display:block;width:70px;height:2px;margin-top:14px;backgro
 .kf-scene-d .kf-dessin{position:absolute;left:0;right:0;bottom:0;width:100%;animation:garde 3s ease-in-out infinite}
 .kimono{font-size:70px;animation:hop 2s ease-in-out infinite}
 .dojo .bg{left:calc(50% - 110px)}.dojo .bd{left:calc(50% + 48px)}
+.kfp{container-type:inline-size;position:relative;aspect-ratio:2/3;width:100%;overflow:hidden;color:#1a1410;display:flex;flex-direction:column;
+ background:radial-gradient(circle,rgba(90,60,20,.07) 1px,transparent 1.5px) 0 0/6px 6px,linear-gradient(180deg,#fbf3e2,#efdfbd);padding:4cqw 5cqw 3cqw}
+.kfp-star{margin:0;text-align:center;font:400 16cqw/1 Rye,serif;color:#c3201f;-webkit-text-stroke:.5cqw #3a1208;letter-spacing:.02em;text-shadow:.8cqw .8cqw 0 rgba(58,18,8,.25)}
+.kfp-scene{position:relative;flex:1;min-height:0}
+.kfp-soleil{position:absolute;left:50%;top:3%;height:88%;aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle at 45% 40%,#ef5a2a,#c3201f 60%,#9c1420)}
+.kfp-heros{position:absolute;left:50%;bottom:0;height:86%;width:auto;max-width:100%;transform:translateX(-50%);filter:drop-shadow(1cqw 1cqw 0 rgba(58,18,8,.25))}
+.kfp-sil{position:absolute;width:17cqw;height:auto;opacity:.92}
+.s1{left:0;top:4%}.s2{right:-1cqw;top:0;width:22cqw}.s3{left:2cqw;bottom:6%}.s4{right:1cqw;bottom:10%}
+.kfp-bas{display:flex;align-items:center;justify-content:space-between;gap:3cqw;border-top:.8cqw solid #c3201f;padding-top:2cqw}
+.kfp-titre{margin:0;font:400 13.5cqw/.92 "Alfa Slab One",Rye,serif;color:#111;letter-spacing:-.01em}
+.kfp-barres{display:flex;gap:1.6cqw}
+.kfp-barres span{writing-mode:vertical-rl;text-orientation:upright;font:700 3.4cqw/1 "Josefin Sans",sans-serif;letter-spacing:-.05em;color:#c3201f;border-left:.9cqw solid #c3201f;border-right:.9cqw solid #c3201f;padding:1cqw .6cqw}
+.kfp-credits{margin:2cqw 0 0;border-top:.5cqw solid #c3201f;padding-top:1.6cqw;text-align:center;font:700 2.7cqw/1.6 "Josefin Sans",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#3a2a1a}
+.kfp-credits b{color:#c3201f}
+.kfp-heros{animation:kfp-garde 3s ease-in-out infinite}
+@keyframes kfp-garde{50%{transform:translateX(-50%) rotate(1deg) translateY(-1cqw)}}
+.kfp-sil{animation:kfp-combat 1.6s ease-in-out infinite}.s2{animation-delay:-.4s}.s3{animation-delay:-.8s}.s4{animation-delay:-1.2s}
+@keyframes kfp-combat{50%{translate:0 -1.5cqw}}
+@media (prefers-reduced-motion:reduce){.kfp-heros,.kfp-sil{animation:none}}
 </style>
 </head>
 <body>
@@ -482,12 +501,13 @@ h2::after{content:"";display:block;width:70px;height:2px;margin-top:14px;backgro
   <span class="ep-num">Piste 3 bis · <i>Nights on Broadway</i>, version kung-fu</span>
   <h2>Le Maître d'Évry</h2>
   <div class="planche deux">
-    <div class="case affiche-kf revele">
-      <p class="kf-star">ONG CHU</p>
-      <p class="kf-sous" style="margin:4px 0 0">DANS SON PLUS GRAND RÔLE</p>
-      <div class="kf-scene kf-scene-d">
-        <span class="kf-soleil"></span>
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 300" class="kf-dessin" role="img" aria-label="Dessin d'Ong Chu en garde de kung-fu, deux bols en équilibre sur les épaules">
+    <div class="case revele" style="padding:0;background:#fbf3e2!important;align-self:start">
+      <div class="kfp">
+  <p class="kfp-star">ONG CHU</p>
+  <div class="kfp-scene">
+    <span class="kfp-soleil"></span>
+    <svg class="kfp-sil s1" viewBox="0 0 80 100" aria-hidden="true"><polyline points="30,30 30,62" fill="none" stroke="#2a1a12" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><polyline points="30,62 26,92" fill="none" stroke="#2a1a12" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><polyline points="30,62 62,30" fill="none" stroke="#2a1a12" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><polyline points="30,40 14,52" fill="none" stroke="#2a1a12" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><polyline points="30,40 48,46" fill="none" stroke="#2a1a12" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="30" cy="18" r="11" fill="#2a1a12"/></svg><svg class="kfp-sil s2" viewBox="0 0 80 100" aria-hidden="true" style="transform:scaleX(-1)"><polyline points="20,40 44,50" fill="none" stroke="#2a1a12" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><polyline points="44,50 74,46" fill="none" stroke="#2a1a12" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><polyline points="44,50 40,72" fill="none" stroke="#2a1a12" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><polyline points="26,42 14,28" fill="none" stroke="#2a1a12" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><polyline points="26,42 10,52" fill="none" stroke="#2a1a12" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="36" r="11" fill="#2a1a12"/></svg><svg class="kfp-sil s3" viewBox="0 0 80 100" aria-hidden="true" style="transform:scaleX(-1)"><polyline points="30,30 32,62" fill="none" stroke="#2a1a12" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><polyline points="32,62 20,92" fill="none" stroke="#2a1a12" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><polyline points="32,62 46,92" fill="none" stroke="#2a1a12" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><polyline points="30,40 62,38" fill="none" stroke="#2a1a12" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><polyline points="30,40 16,30" fill="none" stroke="#2a1a12" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="30" cy="18" r="11" fill="#2a1a12"/></svg><svg class="kfp-sil s4" viewBox="0 0 80 100" aria-hidden="true" style="transform:scaleX(-1)"><polyline points="30,30 30,62" fill="none" stroke="#2a1a12" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><polyline points="30,62 26,92" fill="none" stroke="#2a1a12" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><polyline points="30,62 62,30" fill="none" stroke="#2a1a12" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><polyline points="30,40 14,52" fill="none" stroke="#2a1a12" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><polyline points="30,40 48,46" fill="none" stroke="#2a1a12" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="30" cy="18" r="11" fill="#2a1a12"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 300" class="kfp-heros" role="img" aria-label="Dessin d'Ong Chu en garde de kung-fu, deux bols en équilibre sur les épaules">
  <defs>
   <radialGradient id="peau" cx=".45" cy=".4" r=".7"><stop offset="0" stop-color="#f1c9a0"/><stop offset="1" stop-color="#d49a6a"/></radialGradient>
   <linearGradient id="polo" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#1d1b22"/><stop offset="1" stop-color="#0b0a0d"/></linearGradient>
@@ -536,10 +556,13 @@ h2::after{content:"";display:block;width:70px;height:2px;margin-top:14px;backgro
  <g class="kf-bol kf-bol-g" transform="translate(-18,-12)"><path d="M86 168 Q90 196 116 198 Q142 196 146 168 Z" fill="#f4f7fb" stroke="#2a4d8f" stroke-width="3"/><ellipse cx="116" cy="168" rx="30" ry="6" fill="#c98a3a" stroke="#2a4d8f" stroke-width="3"/><path d="M100 184 q8 -6 16 0 t16 0" fill="none" stroke="#2a4d8f" stroke-width="2"/></g>
  <g class="kf-bol kf-bol-d" transform="translate(18,-12)"><path d="M174 168 Q178 196 204 198 Q230 196 234 168 Z" fill="#f4f7fb" stroke="#2a4d8f" stroke-width="3"/><ellipse cx="204" cy="168" rx="30" ry="6" fill="#c98a3a" stroke="#2a4d8f" stroke-width="3"/><path d="M188 184 q8 -6 16 0 t16 0" fill="none" stroke="#2a4d8f" stroke-width="2"/></g>
 </svg>
-      </div>
-      <p class="kf-titre">LE MAÎTRE<br>D'ÉVRY</p>
-      <p class="kf-sous">IL TIRE · IL POINTE · IL NE RENVERSE JAMAIS SON BOL</p>
-      <p class="kf-credits">un film de toute la famille, avec <b>ONG CHU</b><br>BA NGA · RALOUF · PAKPAK · KADER · MOUSTAPHA</p>
+  </div>
+  <div class="kfp-bas">
+    <p class="kfp-titre">LE MAÎTRE<br>D'ÉVRY</p>
+    <div class="kfp-barres"><span>BIG BOSS</span><span>PÉTANQUE</span></div>
+  </div>
+  <p class="kfp-credits">un film de toute la famille avec <b>ONG CHU</b><br>BA NGA · RALOUF · PAKPAK · KADER · MOUSTAPHA</p>
+</div>
     </div>
     <div class="case nuit revele">
       <div class="recit">L'entraînement secret du maître, au QG du Mousseau.</div>

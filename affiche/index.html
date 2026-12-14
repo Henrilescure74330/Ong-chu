@@ -1,37 +1,34 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Le Maître d'Évry : affiche</title>
-<meta name="robots" content="noindex">
+<title>Le Maître d'Évry : affiche</title><meta name="robots" content="noindex">
 <meta property="og:title" content="LE MAÎTRE D'ÉVRY, avec Ong Chu">
-<link href="https://fonts.googleapis.com/css2?family=Rye&family=Josefin+Sans:wght@600;700&family=Playfair+Display:ital,wght@1,900&display=swap" rel="stylesheet">
-<style>
-*{box-sizing:border-box}html,body{margin:0}
-body{background:#1a1410;min-height:100vh;display:grid;place-items:center;padding:16px;font-family:"Josefin Sans",sans-serif}
-.affiche{container-type:inline-size;position:relative;width:min(100%,540px);aspect-ratio:4/5;overflow:hidden;color:#1a1410;
- background:radial-gradient(circle,rgba(90,60,20,.08) 1px,transparent 1.5px) 0 0/6px 6px,linear-gradient(180deg,#f6ead0,#ecd9b0);box-shadow:0 30px 80px rgba(0,0,0,.6);border:10px solid #f6ead0;outline:2px solid #b0123c;outline-offset:-18px;display:flex;flex-direction:column;align-items:center;padding:4% 6% 3%}
-.star{font:400 10cqw/1 Rye,serif;color:#b0123c;letter-spacing:.06em;margin:0}
-.presente{font:700 2.4cqw "Josefin Sans";letter-spacing:.4em;color:#6a4a1a;margin:6px 0 0}
-.scene{position:relative;flex:none;height:50%;width:100%;display:grid;place-items:center;overflow:visible;margin-top:2%}
-.soleil{position:absolute;height:92%;aspect-ratio:1;left:50%;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle,#ef6a2e,#c41f3a 62%,#9c0f30);top:2%}
-.rayons{position:absolute;height:150%;aspect-ratio:1;left:50%;margin-left:-75%;top:-25%;background:repeating-conic-gradient(rgba(196,31,58,.13) 0 6deg,transparent 6deg 14deg);border-radius:50%;animation:tourne 60s linear infinite}
-@keyframes tourne{to{transform:rotate(360deg)}}
-.heros{position:absolute;left:50%;bottom:0;transform:translateX(-50%);height:100%;width:auto;max-width:100%;filter:drop-shadow(0 10px 0 rgba(26,20,16,.25))}
-.ombre{position:absolute;font-size:clamp(20px,5vw,30px);opacity:.85}
-.o1{left:4%;top:18%;transform:rotate(-20deg)}.o2{right:5%;top:22%;transform:rotate(18deg)}.o3{left:8%;bottom:10%}.o4{right:8%;bottom:12%}
-h1{font:400 10.5cqw/.95 Rye,serif;margin:4px 0 0;text-align:center;letter-spacing:.02em;color:#1a1410;text-shadow:3px 3px 0 #e2b04a}
-.tag{font:italic 900 3.5cqw "Playfair Display",serif;color:#b0123c;margin:8px 0 6px;text-align:center}
-.credits{width:100%;border-top:3px solid #b0123c;margin-top:6px;padding-top:8px;text-align:center;font:700 2.15cqw/1.7 "Josefin Sans";letter-spacing:.14em;color:#3a2a1a;text-transform:uppercase}
-.credits b{color:#b0123c}
-.sortie{position:absolute;right:-46px;top:30px;transform:rotate(38deg);background:#b0123c;color:#f6ead0;font:700 11px "Josefin Sans";letter-spacing:.2em;padding:6px 52px}
-</style></head><body>
-<div class="affiche" id="affiche">
-  <span class="sortie">61 ANS</span>
-  <p class="star">ONG CHU</p>
-  <p class="presente">DANS SON PLUS GRAND RÔLE</p>
-  <div class="scene">
-    <span class="rayons"></span><span class="soleil"></span>
-    <span class="ombre o1">🥃</span><span class="ombre o2">🍾</span><span class="ombre o3">🎤</span><span class="ombre o4">🏆</span>
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 300" class="heros" role="img" aria-label="Dessin d'Ong Chu en garde de kung-fu, deux bols en équilibre sur les épaules">
+<link href="https://fonts.googleapis.com/css2?family=Rye&family=Alfa+Slab+One&family=Josefin+Sans:wght@600;700&family=Playfair+Display:ital,wght@1,900&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box}html,body{margin:0}body{background:#1a1410;min-height:100vh;display:grid;place-items:center;padding:16px}
+.cadre{width:min(100%,560px);box-shadow:0 30px 80px rgba(0,0,0,.6);border:8px solid #fbf3e2}
+.kfp{container-type:inline-size;position:relative;aspect-ratio:2/3;width:100%;overflow:hidden;color:#1a1410;display:flex;flex-direction:column;
+ background:radial-gradient(circle,rgba(90,60,20,.07) 1px,transparent 1.5px) 0 0/6px 6px,linear-gradient(180deg,#fbf3e2,#efdfbd);padding:4cqw 5cqw 3cqw}
+.kfp-star{margin:0;text-align:center;font:400 16cqw/1 Rye,serif;color:#c3201f;-webkit-text-stroke:.5cqw #3a1208;letter-spacing:.02em;text-shadow:.8cqw .8cqw 0 rgba(58,18,8,.25)}
+.kfp-scene{position:relative;flex:1;min-height:0}
+.kfp-soleil{position:absolute;left:50%;top:3%;height:88%;aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle at 45% 40%,#ef5a2a,#c3201f 60%,#9c1420)}
+.kfp-heros{position:absolute;left:50%;bottom:0;height:86%;width:auto;max-width:100%;transform:translateX(-50%);filter:drop-shadow(1cqw 1cqw 0 rgba(58,18,8,.25))}
+.kfp-sil{position:absolute;width:17cqw;height:auto;opacity:.92}
+.s1{left:0;top:4%}.s2{right:-1cqw;top:0;width:22cqw}.s3{left:2cqw;bottom:6%}.s4{right:1cqw;bottom:10%}
+.kfp-bas{display:flex;align-items:center;justify-content:space-between;gap:3cqw;border-top:.8cqw solid #c3201f;padding-top:2cqw}
+.kfp-titre{margin:0;font:400 13.5cqw/.92 "Alfa Slab One",Rye,serif;color:#111;letter-spacing:-.01em}
+.kfp-barres{display:flex;gap:1.6cqw}
+.kfp-barres span{writing-mode:vertical-rl;text-orientation:upright;font:700 3.4cqw/1 "Josefin Sans",sans-serif;letter-spacing:-.05em;color:#c3201f;border-left:.9cqw solid #c3201f;border-right:.9cqw solid #c3201f;padding:1cqw .6cqw}
+.kfp-credits{margin:2cqw 0 0;border-top:.5cqw solid #c3201f;padding-top:1.6cqw;text-align:center;font:700 2.7cqw/1.6 "Josefin Sans",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#3a2a1a}
+.kfp-credits b{color:#c3201f}
+.kfp-heros{animation:kfp-garde 3s ease-in-out infinite}
+@keyframes kfp-garde{50%{transform:translateX(-50%) rotate(1deg) translateY(-1cqw)}}
+.kfp-sil{animation:kfp-combat 1.6s ease-in-out infinite}.s2{animation-delay:-.4s}.s3{animation-delay:-.8s}.s4{animation-delay:-1.2s}
+@keyframes kfp-combat{50%{translate:0 -1.5cqw}}
+@media (prefers-reduced-motion:reduce){.kfp-heros,.kfp-sil{animation:none}}</style></head><body><div class="cadre" id="affiche"><div class="kfp">
+  <p class="kfp-star">ONG CHU</p>
+  <div class="kfp-scene">
+    <span class="kfp-soleil"></span>
+    <svg class="kfp-sil s1" viewBox="0 0 80 100" aria-hidden="true"><polyline points="30,30 30,62" fill="none" stroke="#2a1a12" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><polyline points="30,62 26,92" fill="none" stroke="#2a1a12" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><polyline points="30,62 62,30" fill="none" stroke="#2a1a12" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><polyline points="30,40 14,52" fill="none" stroke="#2a1a12" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><polyline points="30,40 48,46" fill="none" stroke="#2a1a12" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="30" cy="18" r="11" fill="#2a1a12"/></svg><svg class="kfp-sil s2" viewBox="0 0 80 100" aria-hidden="true" style="transform:scaleX(-1)"><polyline points="20,40 44,50" fill="none" stroke="#2a1a12" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><polyline points="44,50 74,46" fill="none" stroke="#2a1a12" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><polyline points="44,50 40,72" fill="none" stroke="#2a1a12" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><polyline points="26,42 14,28" fill="none" stroke="#2a1a12" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><polyline points="26,42 10,52" fill="none" stroke="#2a1a12" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="36" r="11" fill="#2a1a12"/></svg><svg class="kfp-sil s3" viewBox="0 0 80 100" aria-hidden="true" style="transform:scaleX(-1)"><polyline points="30,30 32,62" fill="none" stroke="#2a1a12" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><polyline points="32,62 20,92" fill="none" stroke="#2a1a12" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><polyline points="32,62 46,92" fill="none" stroke="#2a1a12" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><polyline points="30,40 62,38" fill="none" stroke="#2a1a12" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><polyline points="30,40 16,30" fill="none" stroke="#2a1a12" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="30" cy="18" r="11" fill="#2a1a12"/></svg><svg class="kfp-sil s4" viewBox="0 0 80 100" aria-hidden="true" style="transform:scaleX(-1)"><polyline points="30,30 30,62" fill="none" stroke="#2a1a12" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><polyline points="30,62 26,92" fill="none" stroke="#2a1a12" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><polyline points="30,62 62,30" fill="none" stroke="#2a1a12" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><polyline points="30,40 14,52" fill="none" stroke="#2a1a12" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><polyline points="30,40 48,46" fill="none" stroke="#2a1a12" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="30" cy="18" r="11" fill="#2a1a12"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 300" class="kfp-heros" role="img" aria-label="Dessin d'Ong Chu en garde de kung-fu, deux bols en équilibre sur les épaules">
  <defs>
   <radialGradient id="peau" cx=".45" cy=".4" r=".7"><stop offset="0" stop-color="#f1c9a0"/><stop offset="1" stop-color="#d49a6a"/></radialGradient>
   <linearGradient id="polo" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#1d1b22"/><stop offset="1" stop-color="#0b0a0d"/></linearGradient>
@@ -81,8 +78,9 @@ h1{font:400 10.5cqw/.95 Rye,serif;margin:4px 0 0;text-align:center;letter-spacin
  <g class="kf-bol kf-bol-d" transform="translate(18,-12)"><path d="M174 168 Q178 196 204 198 Q230 196 234 168 Z" fill="#f4f7fb" stroke="#2a4d8f" stroke-width="3"/><ellipse cx="204" cy="168" rx="30" ry="6" fill="#c98a3a" stroke="#2a4d8f" stroke-width="3"/><path d="M188 184 q8 -6 16 0 t16 0" fill="none" stroke="#2a4d8f" stroke-width="2"/></g>
 </svg>
   </div>
-  <h1>LE MAÎTRE<br>D'ÉVRY</h1>
-  <p class="tag">Il tire. Il pointe. Il ne renverse jamais son bol.</p>
-  <div class="credits">un film de toute la famille · avec <b>Ong Chu</b><br>Ba Nga · Stéphanie · Stéphane · Agnès<br>Ralouf · PakPak · Kader · Moustapha<br><b>Bientôt dans toutes les salles du Mousseau</b></div>
-</div>
-</body></html>
+  <div class="kfp-bas">
+    <p class="kfp-titre">LE MAÎTRE<br>D'ÉVRY</p>
+    <div class="kfp-barres"><span>BIG BOSS</span><span>PÉTANQUE</span></div>
+  </div>
+  <p class="kfp-credits">un film de toute la famille avec <b>ONG CHU</b><br>BA NGA · RALOUF · PAKPAK · KADER · MOUSTAPHA</p>
+</div></div></body></html>
