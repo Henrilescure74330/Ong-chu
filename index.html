@@ -367,6 +367,12 @@ h2::after{content:"";display:block;width:70px;height:2px;margin-top:14px;backgro
 .pancarte.large{grid-column:1/-1}
 @keyframes agite{50%{transform:rotate(calc(var(--r) * -1)) translateY(-4px)}}
 @media (prefers-reduced-motion:reduce){.pancarte{animation:none}}
+
+.kf-scene-d{aspect-ratio:1/1}
+.kf-scene-d .kf-soleil{inset:4% 0 auto;width:86%}
+.kf-scene-d .kf-dessin{position:absolute;left:0;right:0;bottom:0;width:100%;animation:garde 3s ease-in-out infinite}
+.kimono{font-size:70px;animation:hop 2s ease-in-out infinite}
+.dojo .bg{left:calc(50% - 110px)}.dojo .bd{left:calc(50% + 48px)}
 </style>
 </head>
 <body>
@@ -466,6 +472,87 @@ h2::after{content:"";display:block;width:70px;height:2px;margin-top:14px;backgro
       <div class="terrain" aria-hidden="true">
         <span class="cochonnet"></span><span class="boule b-adv"></span><span class="boule b-tir"></span>
         <span class="onomato carreau">CARREAU !</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ÉPISODE 3 BIS : KUNG-FU -->
+<section class="ep">
+  <span class="ep-num">Piste 3 bis · <i>Nights on Broadway</i>, version kung-fu</span>
+  <h2>Le Maître d'Évry</h2>
+  <div class="planche deux">
+    <div class="case affiche-kf revele">
+      <p class="kf-star">ONG CHU</p>
+      <p class="kf-sous" style="margin:4px 0 0">DANS SON PLUS GRAND RÔLE</p>
+      <div class="kf-scene kf-scene-d">
+        <span class="kf-soleil"></span>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 300" class="kf-dessin" role="img" aria-label="Dessin d'Ong Chu en garde de kung-fu, deux bols en équilibre sur les épaules">
+ <defs>
+  <radialGradient id="peau" cx=".45" cy=".4" r=".7"><stop offset="0" stop-color="#f1c9a0"/><stop offset="1" stop-color="#d49a6a"/></radialGradient>
+  <linearGradient id="polo" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#1d1b22"/><stop offset="1" stop-color="#0b0a0d"/></linearGradient>
+ </defs>
+ <g stroke="#120d08" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+  <!-- buste -->
+  <path d="M92 300 Q96 196 128 176 L192 176 Q224 196 228 300 Z" fill="url(#polo)"/>
+  <path d="M146 176 L160 206 L174 176" fill="#f7f1e3"/>
+  <text x="196" y="236" font-family="Playfair Display,serif" font-style="italic" font-weight="900" font-size="13" fill="#d9b45a" stroke="none" text-anchor="middle">Big Boss</text>
+  <path d="M188 214 l4 -8 4 6 4 -6 4 8 z" fill="#d9b45a" stroke="none"/>
+  <!-- bras gauche (vers l'avant) -->
+  <path d="M106 196 Q70 206 46 176" fill="none" stroke-width="30" stroke="#120d08"/>
+  <path d="M106 196 Q70 206 46 176" fill="none" stroke-width="24" stroke="#1d1b22"/>
+  <path d="M60 188 Q52 182 46 176" fill="none" stroke-width="24" stroke="url(#peau)"/>
+  <!-- main gauche paume ouverte -->
+  <path d="M30 178 Q24 150 30 120 Q36 116 38 124 L40 150 L42 112 Q48 108 50 116 L50 150 L54 116 Q60 112 62 120 L60 156 Q70 150 74 156 Q66 172 56 186 Q44 194 30 178 Z" fill="url(#peau)"/>
+  <!-- bras droit -->
+  <path d="M214 196 Q250 206 274 176" fill="none" stroke-width="30" stroke="#120d08"/>
+  <path d="M214 196 Q250 206 274 176" fill="none" stroke-width="24" stroke="#1d1b22"/>
+  <path d="M260 188 Q268 182 274 176" fill="none" stroke-width="24" stroke="url(#peau)"/>
+  <path d="M290 178 Q296 150 290 120 Q284 116 282 124 L280 150 L278 112 Q272 108 270 116 L270 150 L266 116 Q260 112 258 120 L260 156 Q250 150 246 156 Q254 172 264 186 Q276 194 290 178 Z" fill="url(#peau)"/>
+  <!-- bracelets -->
+  <ellipse cx="52" cy="186" rx="13" ry="6" fill="none" stroke="#d9b45a" stroke-width="3" transform="rotate(-40 52 186)"/>
+  <ellipse cx="268" cy="186" rx="13" ry="6" fill="none" stroke="#d9b45a" stroke-width="3" transform="rotate(40 268 186)"/>
+  <!-- cou -->
+  <path d="M146 150 L146 178 L174 178 L174 150 Z" fill="url(#peau)"/>
+  <!-- tête -->
+  <path d="M120 94 Q118 50 160 46 Q202 50 200 94 Q200 140 160 156 Q120 140 120 94 Z" fill="url(#peau)"/>
+  <!-- cheveux gris argent en mèches -->
+  <path d="M114 104 Q104 50 150 36 Q188 28 206 62 Q214 84 206 108 Q200 84 186 74 Q176 86 160 80 Q146 90 132 80 Q122 92 114 104 Z" fill="#8f8a92"/>
+  <path d="M132 80 Q136 60 152 52 M160 80 Q164 58 182 54 M186 74 Q194 62 198 58" fill="none" stroke="#5d5862" stroke-width="2"/>
+  <!-- lunettes aviateur -->
+  <path d="M128 100 Q130 92 156 94 Q158 112 146 118 Q130 120 128 100 Z" fill="rgba(255,255,255,.25)" stroke="#d9b45a" stroke-width="2.5"/>
+  <path d="M192 100 Q190 92 164 94 Q162 112 174 118 Q190 120 192 100 Z" fill="rgba(255,255,255,.25)" stroke="#d9b45a" stroke-width="2.5"/>
+  <path d="M156 96 Q160 92 164 96" fill="none" stroke="#d9b45a" stroke-width="2.5"/>
+  <!-- yeux (regard de côté, concentré) -->
+  <path d="M136 104 Q144 100 150 104" fill="none" stroke-width="2.5"/><circle cx="147" cy="106" r="2.6" fill="#120d08" stroke="none"/>
+  <path d="M170 104 Q176 100 184 104" fill="none" stroke-width="2.5"/><circle cx="181" cy="106" r="2.6" fill="#120d08" stroke="none"/>
+  <path d="M134 92 L152 96 M168 96 L186 92" stroke-width="3.5"/>
+  <!-- nez, bouche, barbiche -->
+  <path d="M160 108 Q156 122 162 124" fill="none" stroke-width="2.5"/>
+  <path d="M150 136 Q160 132 170 136" fill="none" stroke-width="3"/>
+  <path d="M152 146 Q160 152 168 146" fill="none" stroke="#9a9399" stroke-width="3"/>
+ </g>
+ <!-- bols sur les épaules -->
+ <g class="kf-bol kf-bol-g" transform="translate(-18,-12)"><path d="M86 168 Q90 196 116 198 Q142 196 146 168 Z" fill="#f4f7fb" stroke="#2a4d8f" stroke-width="3"/><ellipse cx="116" cy="168" rx="30" ry="6" fill="#c98a3a" stroke="#2a4d8f" stroke-width="3"/><path d="M100 184 q8 -6 16 0 t16 0" fill="none" stroke="#2a4d8f" stroke-width="2"/></g>
+ <g class="kf-bol kf-bol-d" transform="translate(18,-12)"><path d="M174 168 Q178 196 204 198 Q230 196 234 168 Z" fill="#f4f7fb" stroke="#2a4d8f" stroke-width="3"/><ellipse cx="204" cy="168" rx="30" ry="6" fill="#c98a3a" stroke="#2a4d8f" stroke-width="3"/><path d="M188 184 q8 -6 16 0 t16 0" fill="none" stroke="#2a4d8f" stroke-width="2"/></g>
+</svg>
+      </div>
+      <p class="kf-titre">LE MAÎTRE<br>D'ÉVRY</p>
+      <p class="kf-sous">IL TIRE · IL POINTE · IL NE RENVERSE JAMAIS SON BOL</p>
+      <p class="kf-credits">un film de toute la famille, avec <b>ONG CHU</b><br>BA NGA · RALOUF · PAKPAK · KADER · MOUSTAPHA</p>
+    </div>
+    <div class="case nuit revele">
+      <div class="recit">L'entraînement secret du maître, au QG du Mousseau.</div>
+      <div class="dojo" aria-hidden="true">
+        <span class="bol bg"></span>
+        <span class="kimono">🥋</span>
+        <span class="bol bd"></span>
+      </div>
+      <div class="int">
+        <p>Deux bols de phở brûlants posés sur les épaules. Une heure sans bouger. <b>Pas une goutte renversée.</b></p>
+        <span class="bulle">Le vieux maître : « Concentre-toi ! Un bol renversé, et c'est Ba Nga qui te renverse ! »</span><br>
+        <span class="bulle d cri">Ong Chu : « Calme, maître. Je tire, je pointe, je ne renverse jamais. »</span>
+        <p style="margin-top:12px">Technique ultime : <b>la boule de l'homme ivre</b>. Un petit flash, une boule, et carreau à 10 mètres. Les adversaires n'ont rien vu venir. 🥋</p>
       </div>
     </div>
   </div>
