@@ -298,6 +298,12 @@ h2::after{content:"";display:block;width:70px;height:2px;margin-top:14px;backgro
 .etapes i{font-style:normal;font-size:15px;font-weight:600}
 .etapes i i{font-style:italic}
 @media (prefers-reduced-motion:reduce){.cheval,.saute,.pluie,.avion-t{animation:none}}
+
+.minis{display:flex;justify-content:center;gap:14px;padding:16px 0 0;font-size:30px}
+.minis span{display:inline-block;animation:trinque 1.6s ease-in-out infinite}
+.minis span:nth-child(2n){animation-delay:-.8s}
+@keyframes trinque{0%,100%{transform:rotate(-10deg)}50%{transform:rotate(10deg) translateY(-6px)}}
+@media (prefers-reduced-motion:reduce){.minis span{animation:none}}
 </style>
 </head>
 <body>
@@ -429,12 +435,14 @@ h2::after{content:"";display:block;width:70px;height:2px;margin-top:14px;backgro
   <h2>Flash par-ci, flash par-là</h2>
   <div class="planche deux">
     <div class="case nuit revele" style="min-height:220px">
-      <div class="flash" aria-hidden="true"></div>
-      <div class="recit">Son passe-temps préféré.</div>
+      <div class="recit">Son passe-temps préféré : le « flash », la petite bouteille mini format.</div>
+      <div class="minis" aria-hidden="true"><span>🍾</span><span>🥃</span><span>🍾</span><span>🥃</span><span>🍾</span></div>
       <div class="int">
         <p class="onomato pop">FLASH !</p>
-        <p>Un petit flash par-ci… un petit flash par-là…</p>
-        <p>Compteur de flashs depuis 1977 : <span class="compteur" id="compteur">0</span></p>
+        <p>Un petit flash par-ci… un petit flash par-là… Toujours une mini dans la poche, au cas où. Format de poche, ambiance format XXL.</p>
+        <span class="bulle">« Ralouf, t'as pas un petit flash ? »</span><br>
+        <span class="bulle d cri">« Bien Moustapha, j'en ai toujours deux ! »</span>
+        <p style="margin-top:12px">Compteur de minis depuis 1977 : <span class="compteur" id="compteur">0</span></p>
       </div>
     </div>
     <div class="case rouge revele">
